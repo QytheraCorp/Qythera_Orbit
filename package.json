@@ -1,0 +1,13 @@
+{
+  "name": "qythera-orbit",
+  "version": "0.4.0",
+  "private": true,
+  "description": "A hierarchical team of AI agents for Claude Code, with a live dashboard. You make the decisions.",
+  "license": "MIT",
+  "author": "Qythera",
+  "repository": { "type": "git", "url": "git+https://github.com/QytheraCorp/Qythera_Orbit.git" },
+  "type": "module",
+  "bin": { "orbit": "./orbit.mjs" },
+  "engines": { "node": ">=22.12" },
+  "scripts": { "test": "node --test tests/" }
+}

@@ -1,0 +1,7 @@
+# Project data and operator materials stay on this machine
+/projects/*
+!/projects/.gitkeep
+/assets/*
+!/assets/README.md
+.claude/settings.local.json
+.claude/worktrees/
